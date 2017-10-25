@@ -7,7 +7,6 @@ ___
 ---
 
 ## **Overview**
----
 ### **Type**
 * City builder 
 * Resource Management
