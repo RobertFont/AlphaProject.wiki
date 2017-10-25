@@ -28,9 +28,9 @@ ___
 ## **Gameplay**
 Your objective is to keep your citizens's happiness high, building a city and producing resources to maintain it. You are the feudal lord of the city, so if people gets angry you will get fired. During the raise of your city there will be random events that will challenge your management ability, making difficult to keep on producing or building.
 ## **Synopsis**
-* The king has given you access to a part of his territory, as a feudal lord it's your duty to harvest this lands, recruit new workers and expand your settlement in order to properly prepare it for any inconvinient events that happen in this hostile environment.
+The king has given you access to a part of his territory, as a feudal lord it's your duty to harvest this lands, recruit new workers and expand your settlement in order to properly prepare it for any inconvinient events that happen in this hostile environment.
 ___
-# **Mechanics**
+# **Mechanics & Dynamics**
 ### **List of mechanics and dynamics in the game**
 * Basic Mechanics
  - Building: the player can place where the buildings will be build.
@@ -45,4 +45,22 @@ ___
 ## **Cameras**
 Isometric camera pinting to the terrain.
 
-Camera reference : 
+Camera reference : Age of empires 2
+
+GAMEPLAY SCREENSHOT
+___
+
+## **Controls**
+### **Camera Controls**
+* Camera movement: W, A, S, D.
+* Camera rotation: Q, E.
+* Camera Zoom: Mousewheel.
+### **Gameplay Controls**
+* Left mouse button: Select.
+* Escape: Exit, go back, cancel.
+### **Menu controls**
+* Left mouse button: Select.
+* Escape: Go back.
+___
+# **Screens**
+___
