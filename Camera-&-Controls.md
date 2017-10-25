@@ -1,0 +1,21 @@
+# **Camera**
+Isometric camera pinting to the terrain.
+
+Camera reference : Age of empires 2
+
+GAMEPLAY SCREENSHOT
+![](WikiResources/aoe2Reference.jpg)
+___
+
+## **Controls**
+### **Camera Controls**
+* Camera movement: W, A, S, D.
+* Camera rotation: Q, E.
+* Camera Zoom: Mousewheel.
+### **Gameplay Controls**
+* Left mouse button: Select.
+* Escape: Exit, go back, cancel.
+### **Menu controls**
+* Left mouse button: Select.
+* Escape: Go back.
+___
