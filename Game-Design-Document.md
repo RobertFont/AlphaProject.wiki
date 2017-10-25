@@ -1,11 +1,11 @@
 # **Index**
 [Introduction](https://github.com/RobertFont/AlphaProject/wiki/Game-Design-Document#introduction)
 
-[Mechanics & Dynamics](https://github.com/RobertFont/AlphaProject/wiki/Mechanics-&-Dynamics)
+[Mechanics & Dynamics](https://github.com/RobertFont/AlphaProject/wiki/Game-Design-Document#mechanics--dynamics)
 
-[Camera & Controls](https://github.com/RobertFont/AlphaProject/wiki/Camera-&-Controls)
+[Camera & Controls](https://github.com/RobertFont/AlphaProject/wiki/Game-Design-Document#camera)
 
-[Screenshots](https://github.com/RobertFont/AlphaProject/wiki/ScreenShots)
+[Screenshots](https://github.com/RobertFont/AlphaProject/wiki/Game-Design-Document#screenshots)
 ___
 # **Introduction**
 ## **Overview**
