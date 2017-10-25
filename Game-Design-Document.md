@@ -1,5 +1,5 @@
 # **Index**
-[Introduction](https://github.com/RobertFont/AlphaProject/wiki/Introduction)
+[Introduction](Introduction)
 
 [Mechanics & Dynamics](https://github.com/RobertFont/AlphaProject/wiki/Mechanics-&-Dynamics)
 
