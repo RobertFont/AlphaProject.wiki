@@ -9,9 +9,10 @@ ___
 ## **Overview**
 ---
 ### **Type**
-City builder, Resource Management
+* City builder 
+* Resource Management
 ### **View**
-3D
+* 3D
 ### **Aesthetic**
-30% -> Cartoon
-70% -> Realistic
+* 30% -> Cartoon
+* 70% -> Realistic
