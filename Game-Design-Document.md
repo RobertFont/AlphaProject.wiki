@@ -62,5 +62,5 @@ ___
 * Left mouse button: Select.
 * Escape: Go back.
 ___
-# **Screens**
+# **Screenshots**
 ___
