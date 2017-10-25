@@ -49,7 +49,6 @@ Camera reference : Age of empires 2
 
 GAMEPLAY SCREENSHOT
 ![](WikiResources/aoe2Reference.jpg)
-___
 
 ## **Controls**
 ### **Camera Controls**
