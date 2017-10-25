@@ -1,3 +1,3 @@
 # **Index**
-[Introduction](wiki/Introduction)
+[Introduction](https://github.com/RobertFont/AlphaProject/wiki/Introduction)
 ___
