@@ -48,7 +48,7 @@ Isometric camera pinting to the terrain.
 Camera reference : Age of empires 2
 
 GAMEPLAY SCREENSHOT
-(WikiResources/aoe2Reference.jpg)
+[](WikiResources/aoe2Reference.jpg)
 ___
 
 ## **Controls**
