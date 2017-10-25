@@ -17,4 +17,6 @@ GAMEPLAY SCREENSHOT
 ### **Menu controls**
 * Left mouse button: Select.
 * Escape: Go back.
+
+[Return to index](https://github.com/RobertFont/AlphaProject/wiki/Index#index)
 ___
