@@ -1,11 +1,5 @@
 # **Index**
----
-
-___
-
 # **Introduction**
----
-
 ## **Overview**
 ### **Type**
 * City builder 
