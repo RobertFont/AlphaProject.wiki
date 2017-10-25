@@ -1,5 +1,5 @@
 # **Index**
-[Introduction](GameDesignDocument/Introduction)
+[Introduction](https://github.com/RobertFont/AlphaProject/wiki/Game-Design-Document#introduction)
 
 [Mechanics & Dynamics](https://github.com/RobertFont/AlphaProject/wiki/Mechanics-&-Dynamics)
 
