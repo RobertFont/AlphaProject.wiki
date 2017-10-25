@@ -1,3 +1,3 @@
 # **Index**
-[Introduction](http://google.com)
+[Introduction](wiki/Introduction)
 ___
