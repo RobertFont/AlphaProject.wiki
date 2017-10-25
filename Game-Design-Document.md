@@ -42,7 +42,7 @@ ___
  - Gain resources/services: buildings with workers generate resources or services.
  - Recover resources: The player can recover 30% of the resources by destroying a building.
 ___
-## **Cameras**
+# **Camera**
 Isometric camera pinting to the terrain.
 
 Camera reference : Age of empires 2
