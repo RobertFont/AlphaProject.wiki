@@ -17,3 +17,12 @@ ___
 * Fantasy
 ### **Target**
 * +12 ([PEGI](www.pegi.info/en/index))
+### **Platforms**
+* PC
+### **Computer graphic requirements**
+* Low
+### **Controllers**
+* Keyboard
+### **Launch**
+* June 2018
+## **Gameplay**
