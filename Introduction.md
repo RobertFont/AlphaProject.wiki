@@ -1,4 +1,4 @@
-# <span style="color:blue">**Introduction**</span>
+# **Introduction**
 ## **Overview**
 ### **Type**
 * City builder 
