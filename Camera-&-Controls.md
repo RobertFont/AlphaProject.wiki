@@ -1,10 +1,14 @@
 # **Camera**
 Isometric camera pinting to the terrain.
 
-Camera reference : Age of empires 2
+Camera references : 
+###Age of empires 2
 
-REFERENCE GAMEPLAY SCREENSHOT
 ![Referencia](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/aoe2Reference.jpg)
+
+###Imperium Civitas 2
+
+![Referencia](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/imperiumCivitas.jpg)
 
 ## **Controls**
 ### **Camera Controls**
