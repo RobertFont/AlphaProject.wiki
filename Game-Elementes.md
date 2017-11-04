@@ -19,3 +19,5 @@ These are your main resources:
 - Idea
 - MockUps
 ___
+
+# [Ideas](https://github.com/RobertFont/AlphaProject/blob/master/Docs/ideas.md)
