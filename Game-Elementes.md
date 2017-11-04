@@ -1,8 +1,10 @@
 # **User Interface**
 ## **Menu**
+- Reference
 - Idea
 - MockUps
 ## **Gameplay**
+- Reference
 - Idea
 - MockUps
 #### **Resources Bar**
@@ -16,6 +18,7 @@ These are your main resources:
 - Happiness: Current happiness of your population.
 
 #### **Manage Workers**
+- Reference
 - Idea
 - MockUps
 ___
