@@ -1,8 +1,16 @@
-## **User Interface**
-### **Menu**
-##### MockUp
-##### Final Art
-### **Gameplay**
-##### MockUp
-##### Final Art
+# **User Interface**
+## **Menu**
+- MockUps
+- Final Art
+## **Gameplay**
+- MockUps
+- Final Art
 #### **Resources Bar**
+This bar display your current resources all time, while you are playing.
+
+These are your main resources:
+- Gold: Total current gold.
+- Meal: Total current Meal
+- Wood: Total current Wood.
+- Stone: Total current Stone.
+- Happiness: Current happiness of your population.
