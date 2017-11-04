@@ -5,6 +5,7 @@
   - Assign workers: the player can assign or desassign peasants to work places.
   - Destroy buildings: the player can destroy any buildings.
   - Events: During the game some events will appear(fire, plagues, etc.)
+
 * **Dynamics**
   - Reject/Resist events: the player can reject events by building the proper buildings.
   - Gain resources/services: buildings with workers generate resources or services.
