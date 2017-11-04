@@ -10,4 +10,5 @@
 
 [Game Elements](https://github.com/RobertFont/AlphaProject/wiki/Game-Elementes)
 
+[Environment Mechanics](https://github.com/RobertFont/AlphaProject/wiki/Environment-Mechanics)
 ___
