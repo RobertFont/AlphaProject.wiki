@@ -1,10 +1,10 @@
 # **User Interface**
 ## **Menu**
+- Idea
 - MockUps
-- Final Art
 ## **Gameplay**
+- Idea
 - MockUps
-- Final Art
 #### **Resources Bar**
 This bar display your current resources all time, while you are playing.
 
@@ -14,3 +14,7 @@ These are your main resources:
 - Wood: Total current Wood.
 - Stone: Total current Stone.
 - Happiness: Current happiness of your population.
+
+#### **Manage Workers**
+- Idea
+- MockUps
