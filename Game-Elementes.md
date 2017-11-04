@@ -8,7 +8,7 @@
 ## **Gameplay Screen**
 - Reference
 
-![Reference]()
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/gameplayScreenReference.jpg)
 - Idea
 - MockUps
 #### **Resources Bar**
