@@ -1,14 +1,14 @@
 # **Index**
 
-[Introduction](https://github.com/RobertFont/AlphaProject/wiki)
+[**Introduction**](https://github.com/RobertFont/AlphaProject/wiki)
 
-[Mechanics & Dynamics](https://github.com/RobertFont/AlphaProject/wiki/Mechanics-&-Dynamics)
+[**Mechanics & Dynamics**](https://github.com/RobertFont/AlphaProject/wiki/Mechanics-&-Dynamics)
 
-[Camera & Controls](https://github.com/RobertFont/AlphaProject/wiki/Camera-&-Controls)
+[**Camera & Controls**](https://github.com/RobertFont/AlphaProject/wiki/Camera-&-Controls)
 
-[Game Elements](https://github.com/RobertFont/AlphaProject/wiki/Game-Elementes)
+[**Game Elements**](https://github.com/RobertFont/AlphaProject/wiki/Game-Elementes)
 
-[World Description](https://github.com/RobertFont/AlphaProject/wiki/World-Description)
+[**World Description**](https://github.com/RobertFont/AlphaProject/wiki/World-Description)
 
-[Screenshots](https://github.com/RobertFont/AlphaProject/wiki/ScreenShots)
+[**Screenshots**](https://github.com/RobertFont/AlphaProject/wiki/ScreenShots)
 ___
