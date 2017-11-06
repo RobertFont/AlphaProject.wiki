@@ -29,3 +29,6 @@ Our main references are Imperivm civitas 2 and the esthetics are inspired by War
 ![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/warcraftEstheticReference.jpg)
 
 ![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/warcraftEstheticReference2.jpg)
+___
+
+# [Ideas](https://github.com/RobertFont/AlphaProject/blob/master/Docs/ideas.md)
