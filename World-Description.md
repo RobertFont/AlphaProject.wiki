@@ -20,7 +20,7 @@ The main colors are grey, brown and green.
 
 ### **References**
 
-Our main references are Imperivm civitas 2 and the esthetics of the game are inspired by Warcraft 3.
+Our main references are Imperivm civitas 2 and the esthetics are inspired by Warcraft 3.
 
 ![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/imperiumGameplayReference.jpg)
 
