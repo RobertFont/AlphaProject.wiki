@@ -21,6 +21,7 @@ These are the main resources:
 - Meal: Total current Meal
 - Wood: Total current Wood.
 - Stone: Total current Stone.
+- Population: Total current Population.
 - Happiness: Current happiness of your population.
 
 #### **Manage Workers**
