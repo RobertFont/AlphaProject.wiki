@@ -4,6 +4,7 @@
 
 ![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/titleScreenReference.png)
 - Idea
+
 ![Idea](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/ideaTitleScreen.png)
 - MockUps
 ## **Gameplay Screen**
