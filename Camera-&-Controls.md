@@ -1,4 +1,4 @@
-# **Camera**
+## **Camera**
 Isometric camera pinting to the terrain.
 
 Camera references : 
