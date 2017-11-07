@@ -1,4 +1,3 @@
-### **List of mechanics and dynamics in the game**
 * **Basic Mechanics**
   - Building: the player can place where the buildings will be build.
   - Assign workers: the player can assign or desassign peasants to work places.
