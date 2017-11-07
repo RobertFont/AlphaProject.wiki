@@ -1,6 +1,6 @@
 # **Index**
 
-[Introduction](https://github.com/RobertFont/AlphaProject/wiki)
+[Home](https://github.com/RobertFont/AlphaProject/wiki)
 
 [Introduction](https://github.com/RobertFont/AlphaProject/wiki/Introduction)
 
