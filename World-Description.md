@@ -22,10 +22,10 @@ The main colors are grey, brown and green.
 
 Our main references are Imperivm civitas 2 and the esthetics are inspired by Warcraft 3.
 
-![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/imperiumGameplayReference.jpg)
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/ImperiumGameplayReference.jpg)
 
-![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/imperiumGameplayReference2.png)
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/ImperiumGameplayReference2.png)
 
-![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/warcraftEstheticReference.jpg)
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/WarcraftEstheticReference.jpg)
 
-![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/warcraftEstheticReference2.jpg)
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/WarcraftEstheticReference2.jpg)
