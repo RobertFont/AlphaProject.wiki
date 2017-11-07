@@ -2,15 +2,15 @@
 ## **Title Screen**
 - Reference
 
-![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/titleScreenReference.png)
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/TitleScreenReference.png)
 - Idea
 
-![Idea](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/ideadTitleScreen.png)
+![Idea](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/IdeadTitleScreen.png)
 - MockUps
 ## **Gameplay Screen**
 - Reference
 
-![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/gameplayScreenReference.jpg)
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/GameplayScreenReference.jpg)
 - Idea
 - MockUps
 #### **Resources Bar**
