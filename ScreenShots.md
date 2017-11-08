@@ -2,6 +2,7 @@
 
 ### Mails
 - * Adriá Arranz: [Mail](adri.arranz102@gmail.com)
+- * Adriá Arranz: [adri.arranz102@gmail.com](adri.arranz102@gmail.com)
 - [Adriá Arranz](adri.arranz102@gmail.com)
 - cristianluzon@gmail.com
 - jjorba95@gmail.com
