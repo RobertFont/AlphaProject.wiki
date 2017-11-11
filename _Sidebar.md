@@ -10,7 +10,7 @@
 
 [Game Flow](https://github.com/RobertFont/AlphaProject/wiki/Game-Flow)
 
-[Game Elements](https://github.com/RobertFont/AlphaProject/wiki/Game-Elementes)
+[Game Elements](https://github.com/RobertFont/AlphaProject/wiki/Game-Elements)
 
 [World Description](https://github.com/RobertFont/AlphaProject/wiki/World-Description)
 
