@@ -29,6 +29,7 @@ During events you have a time limit to react and to choose what to do, what buil
 
 ## **Type of Players**
 SettleMen is focused to two types of players; Achievers and Explorers.
+
 For players that want to explore and know how the game works and for other ones that want to dominate it, to build the most prosper town.
 
 ## **Types of Fun**
