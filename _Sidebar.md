@@ -14,6 +14,4 @@
 
 [World Description](https://github.com/RobertFont/AlphaProject/wiki/World-Description)
 
-[Screenshots](https://github.com/RobertFont/AlphaProject/wiki/ScreenShots)
-
 ___
