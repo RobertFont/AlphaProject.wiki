@@ -38,3 +38,11 @@ For players that want to explore and know how the game works and for other ones 
 * Beauty
 * Power
 * Gathering
+
+## **Feedback**
+* Positive feedback examples:
+    * Building a Unique Building adds a permanent bonus.
+    * Reject/resist an event will delete a negative effect.
+* Negative feedback examples:
+    * Events produce a bad effect over time.
+    * Not rejecting/resist an event produces a bad effect.
