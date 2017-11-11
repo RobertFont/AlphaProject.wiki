@@ -26,7 +26,4 @@ Camera references :
 ![Menu flowchart](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/MenuFlowChart.png)
 ![In game flowchart](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/InGameFlowChart.PNG)
 
-
-
-[Return to index](https://github.com/RobertFont/AlphaProject/wiki/Index#index)
 ___
