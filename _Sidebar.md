@@ -8,6 +8,8 @@
 
 [Camera & Controls](https://github.com/RobertFont/AlphaProject/wiki/Camera-&-Controls)
 
+[Game Flow](https://github.com/RobertFont/AlphaProject/wiki/Game-Flow)
+
 [Game Elements](https://github.com/RobertFont/AlphaProject/wiki/Game-Elementes)
 
 [World Description](https://github.com/RobertFont/AlphaProject/wiki/World-Description)
