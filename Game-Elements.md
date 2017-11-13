@@ -7,6 +7,8 @@
 
 ![Idea](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/IdeadTitleScreen.png)
 - MockUps
+
+## **Options Screen**
 ## **Gameplay Screen**
 - Reference
 
