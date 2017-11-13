@@ -8,12 +8,19 @@
 ![Idea](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/IdeadTitleScreen.png)
 - MockUps
 
+![Mockup](https://github.com/RobertFont/AlphaProject/blob/master/MockUp/MockupMenu01.png)
+
 ## **Options Screen**
+
+
+![Mockup](https://github.com/RobertFont/AlphaProject/blob/master/MockUp/MockupGameOptions.png)
+
 ## **Gameplay Screen**
 - Reference
 
 ![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/GameplayScreenReference.jpg)
 - MockUps
+
 ![Mockup](https://github.com/RobertFont/AlphaProject/blob/master/MockUp/MockupGameplay02.png)
 #### **Resources Bar**
 This bar display the current resources all time, while you are playing.
