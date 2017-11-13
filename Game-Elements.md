@@ -13,6 +13,7 @@
 ![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/GameplayScreenReference.jpg)
 - Idea
 - MockUps
+![Mockup](https://github.com/RobertFont/AlphaProject/blob/master/MockUp/MocapGameplay01.png)
 #### **Resources Bar**
 This bar display the current resources all time, while you are playing.
 
