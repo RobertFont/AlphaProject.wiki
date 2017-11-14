@@ -27,9 +27,8 @@ This bar display the current resources all time, while you are playing.
 
 These are the main resources:
 - Gold: Total current gold.
-- Meal: Total current Meal
-- Wood: Total current Wood.
-- Stone: Total current Stone.
+- Food: Total current food
+- Wood: Total current wood.
 - Population: Total current Population.
 - Happiness: Current happiness of your population.
 ___
