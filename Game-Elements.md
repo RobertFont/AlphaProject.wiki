@@ -32,11 +32,6 @@ These are the main resources:
 - Stone: Total current Stone.
 - Population: Total current Population.
 - Happiness: Current happiness of your population.
-
-#### **Manage Workers**
-- Reference
-- Idea
-- MockUps
 ___
 
 # **Ideas**
