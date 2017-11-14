@@ -29,7 +29,7 @@ These are the main resources:
 - Gold: Total current gold.
 - Food: Total current food
 - Wood: Total current wood.
-- Population: Total current Population.
+- Population: current workes and max workers.
 - Happiness: Current happiness of your population.
 ___
 
