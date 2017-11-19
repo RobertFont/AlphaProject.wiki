@@ -13,7 +13,7 @@
 * Builder
 * Fantasy
 ### **Target**
-* +12 ([PEGI](www.pegi.info/en/index))
+* +12 ([PEGI](http://www.pegi.info/en/index))
 ### **Platforms**
 * PC
 ### **Computer graphic requirements**
