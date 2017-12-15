@@ -5,8 +5,8 @@
 ### **View**
 * 3D
 ### **Aesthetic**
-* 30% -> Cartoon
-* 70% -> Realistic
+* 80% -> Cartoon
+* 20% -> Realistic
 ### **Adjectives**
 * Medieval
 * Strategy
@@ -17,9 +17,9 @@
 ### **Platforms**
 * PC
 ### **Computer graphic requirements**
-* Low
+* Low(lmao)
 ### **Controllers**
-* Keyboard
+* Keyboard & mouse
 ### **Launch**
 * Med. 2018
 ## **Gameplay**
