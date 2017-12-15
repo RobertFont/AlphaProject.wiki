@@ -17,7 +17,7 @@
 ### **Platforms**
 * PC
 ### **Computer graphic requirements**
-* Low(lmao)
+* Low
 ### **Controllers**
 * Keyboard & mouse
 ### **Launch**
