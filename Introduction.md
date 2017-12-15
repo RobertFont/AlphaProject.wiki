@@ -5,8 +5,7 @@
 ### **View**
 * 3D
 ### **Aesthetic**
-* 80% -> Cartoon
-* 20% -> Realistic
+* 100% -> Cartoon
 ### **Adjectives**
 * Medieval
 * Strategy
