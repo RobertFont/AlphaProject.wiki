@@ -103,7 +103,7 @@ ___
 * **Ghosts:** Happiness reduced.
 * **Witches burned:** Happiness increases. A peasant dies.
 * **Illness plague:** Population death over time. Happiness reduced.
-* **Fires:** Building lost if not extiguished. If the building produces a resource, it stops during this event.
+* **Fires:** Building lost if not extiguished.
 * **Sickness:** Happiness reduced. Production reduced.
 * **Lost kid:** Happiness reduced.
 * **Cat stuck in a tree:** Happiness reduced.
@@ -115,11 +115,11 @@ ___
 * **Beavers plague:** Wood production reduced.
 * **Magpies plague:** Gold production reduced.
 * **Wolves plague:** Food production reduced.
-* **Parasites:** Happiness reduced. Production reduced.
-* **Drought:** Food and wood production reduced. Increased probability of Fires.
-* **Heavy rains:** Food and wood production increased. Reduced probability of Fires.
-* **Chivalrous dispute:** A peasant dies.
+* **Parasites:** Happiness and Production reduced.
+* **Drought:** Food production reduced.
+* **Rain:** Food production increased. Eliminates active Fires.
 * **Scammers:** You lose X resources.
+* **Bugs Plague:** Affected farms producton is stopped.
 
 
 
