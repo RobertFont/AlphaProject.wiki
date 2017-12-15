@@ -67,7 +67,7 @@ ___
 * Fountains
 ## Core Buildings
 * **Town Hall:** Core of the settlement. Allows building. If destroyed, happiness reduced drastically.
-* **House:** Increases maximum population and gives 2 peasants.
+* **House:** Increases maximum population and gives 4 peasants.
 * **Lumber Mill:** Produces wood. Must be placed near a forest to produce.
 * **Gold Mine:** Produces gold. Must be placed on a mine.
 * **Warehouse:** Stores resources.
