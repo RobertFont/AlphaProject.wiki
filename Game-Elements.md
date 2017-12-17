@@ -68,8 +68,11 @@ ___
 * References to other games
 ## Terrain
 * Trees
-* Bushes
-* Fountains
+* Mountains
+* Rocks
+* Mushrooms
+* Goldmines
+* Bridges
 ## Core Buildings
 * **Town Hall:** Core of the settlement. Allows building. If destroyed, happiness reduced drastically.
 * **House:** Increases maximum population and gives 4 peasants.
