@@ -1,7 +1,7 @@
 * **Basic Mechanics**
   - Building: the player can place where the buildings will be build.
   - Assign workers: the player can assign or desassign peasants to work places.
-  - Destroy buildings: the player can destroy any buildings.
+  - Destroy/Repair: the player can destroy any buildings and repair bridges.
   - Events: During the game some events will appear(fire, plagues, etc.)
 
 * **Dynamics**
