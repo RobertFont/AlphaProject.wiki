@@ -21,11 +21,11 @@ The main colors are grey, brown, green and blue.
 
 ### **References**
 
-Our main references are Imperivm civitas 2 and the esthetics are inspired by Warcraft 3.
+Our main references are Kingdom and Castles and the esthetics are inspired by Warcraft 3.
 
-![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/ImperiumGameplayReference.jpg)
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/KingdomAndCastlesReference01.jpg)
 
-![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/ImperiumGameplayReference2.png)
+![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/KingdomAndCastlesReference02.jpg)
 
 ![Reference](https://github.com/RobertFont/AlphaProject/blob/master/WikiResources/WarcraftEstheticReference.jpg)
 
