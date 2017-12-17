@@ -22,6 +22,10 @@
 - MockUps
 
 ![Mockup](https://github.com/RobertFont/AlphaProject/blob/master/MockUp/MockupGameplay02.png)
+
+- Alpha Mockups
+![NewMockup1](https://github.com/RobertFont/AlphaProject/blob/master/MockUp/MockupsGameplayAlpha01.png)
+![NewMockup2](https://github.com/RobertFont/AlphaProject/blob/master/MockUp/MockupsGameplayAlpha02.png)
 #### **Resources Bar**
 This bar display the current resources all time, while you are playing.
 
