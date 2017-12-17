@@ -7,6 +7,7 @@ The world is a medieval oriented portion of land.
 The environment is based on a mediterranean terrain, with forests, mines and grass. Based on medieval age architecture, culture and intellect. Mountains, rocks and water delimitate the map.
 
 * The terrain will have forests and mines prepared strategically to gain resources during the game.
+* The map is separated in parts by rivers, some bridges join them in specific places.
 
 ### **Architecture**
 
